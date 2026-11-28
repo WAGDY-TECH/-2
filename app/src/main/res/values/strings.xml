@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PDF Editor — Arabic</string>
+    <string name="open_pdf">Open a PDF file</string>
+    <string name="app_tagline">Full PDF editor with complete Arabic support and any font</string>
+    <string name="feature_text">Add &amp; edit Arabic / RTL text with any font on your device</string>
+    <string name="feature_draw">Draw, highlight and white-out</string>
+    <string name="feature_images">Insert images and signatures</string>
+    <string name="feature_pages">Rotate, delete and reorder pages</string>
+    <string name="feature_export">Export the edited PDF</string>
+    <string name="error_open">Could not open this file</string>
+    <string name="toolbar_text">Text</string>
+    <string name="toolbar_draw">Draw</string>
+    <string name="toolbar_highlight">Highlight</string>
+    <string name="toolbar_whiteout">White-out</string>
+    <string name="toolbar_image">Image</string>
+    <string name="toolbar_pages">Pages</string>
+    <string name="toolbar_undo">Undo</string>
+    <string name="toolbar_save">Save</string>
+    <string name="edit">Edit</string>
+    <string name="delete">Delete</string>
+    <string name="text_hint">Type text here…</string>
+    <string name="font">Font</string>
+    <string name="size">Size</string>
+    <string name="color">Color</string>
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="import_font">Import font (TTF / OTF)</string>
+    <string name="stamp_mode">Best Arabic shaping (render as image)</string>
+    <string name="apply">Apply</string>
+    <string name="page_of">%1$d / %2$d</string>
+    <string name="saving">Saving PDF…</string>
+    <string name="saved">Saved</string>
+    <string name="save_error">Saving failed</string>
+    <string name="pages_title">Pages</string>
+    <string name="rotate_left">Rotate left</string>
+    <string name="rotate_right">Rotate right</string>
+    <string name="move_up">Move up</string>
+    <string name="move_down">Move down</string>
+    <string name="page_number">Page %1$d</string>
+    <string name="delete_page_confirm">Delete this page?</string>
+    <string name="new_text">New text</string>
+</resources>

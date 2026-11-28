@@ -1,0 +1,4 @@
+Bundled fonts are licensed under the SIL Open Font License 1.1:
+- Amiri (c) The Amiri Project (https://github.com/aliftype/amiri)
+- Noto Naskh Arabic (c) The Noto Project Authors (https://github.com/notofonts)
+Full license text: https://openfontlicense.org
